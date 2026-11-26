@@ -4,6 +4,7 @@
   --green: #2E7D32; --greenfill: #EEF7EE; --red: #C62828; --redfill: #FDECEC; --amber: #B45309; --amberfill: #FFF4E0;
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; }
 body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--text); background: #F7FAFD; line-height: 1.5; font-size: 16px; }
 a { color: var(--blue); }
